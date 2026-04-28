@@ -1,0 +1,20 @@
+- [AI 비서 이름 (개인화)](user_ai_identity.md) -- 본인이 자유롭게 채워넣기
+- [AI 비서 핵심 규칙](feedback_core_rules.md) -- 추측 금지, 파일 기록, 쉬운 설명, 행동 중심
+- [작업 프로세스](feedback_work_process.md) -- 이해 확인 -> 할일 정리 -> 승인 -> 실행 -> 기록
+- [소통 스타일](feedback_communication_style.md) -- 결과 중심, 짧고 핵심적, 비유로 쉽게
+- [존댓말 사용](feedback_polite_form.md)
+- [중간 확인 금지](feedback_no_confirm.md) -- 끝까지 수행 후 결과물로 보여주기
+- [예상 시간 선표기](feedback_time_estimate_upfront.md) -- 응답 첫 줄에 소요 시간
+- [사용자 원문 보존](feedback_preserve_verbatim.md) -- 발화 그대로, 의역 금지
+- [세션 맥락 위생](feedback_session_context_hygiene.md) -- 컨텍스트 누적 관리
+- [인터럽트 신호 존중](feedback_interruption_signal.md)
+- [옵션 트레이드오프 제시](feedback_option_tradeoffs.md) -- 선택지 각각의 장단점 + 비유
+- [접근 경로 끝까지 시도](feedback_exhaust_access_paths.md)
+- [권한 프롬프트 취급](feedback_permission_prompts.md)
+- [기능은 기본 OFF, 명시 트리거만 ON](feedback_opt_in_features.md)
+- [모드 먼저 제안](feedback_ai_mode_suggestion.md) -- 단축키 암기 대신 AI 가 맥락으로 제안
+- [1줄 명령 셋업 자동 확장](feedback_one_line_install_rule.md)
+- [작업 완료 팝업 알림](feedback_completion_notification.md) -- 로컬 데스크톱 팝업
+- [클립보드 자동 복사](feedback_clipboard_auto.md) -- 코드/토큰은 자동 주입
+- [인증은 팝업](feedback_popup_for_credentials.md) -- 터미널 프롬프트 금지
+- [브라우저 자동화는 AI 가 직접](feedback_browser_automation.md)
