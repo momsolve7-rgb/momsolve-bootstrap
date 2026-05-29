@@ -38,28 +38,9 @@ if (-not (Test-Path "$wmem\MEMORY.md")) {
   "# Woogyeong Memory Index`n`n(Claude Code will auto add behavior rules and work records here over time)" | Set-Content "$wmem\MEMORY.md" -Encoding UTF8
 }
 
-# 4. CLAUDE.md (Woogyeong)
-$claudeMd = @"
-# Woogyeong PC Global Rules
-
-## Single Memory Store (Woogyeong personal)
-- Canonical path: ``$wmem``
-- This folder = momsolve-woogyeong-records private repo
-- Yorizs PC memory (my-assistant) NEVER syncs here
-
-## Yorizs Operational Assets (reference plus operational permission)
-- Path: ``$assistantDest`` (momsolve-assistant repo, shared between PCs)
-- Operational code edits (brands.json, scrape.js, plist) = git push OK
-- Yorizs memory = read-only reference
-
-## GitHub Sync
-- ``my-records`` (Woogyeong own): PUSH auto, PULL on explicit request only
-- ``my-assistant`` (Yorizs assets): PUSH auto, PULL on explicit request only
-
-## AI Assistant Name
-Free choice. Edit memory/user_ai_identity.md as you like.
-"@
-$claudeMd | Set-Content "$HOME\CLAUDE.md" -Encoding UTF8
+# 4. CLAUDE.md (Woogyeong) - fetch canonical template (memory separation + handoff routing).
+#    Single source of truth = claude-woogyeong.md. -OutFile keeps Korean bytes intact.
+Invoke-WebRequest -UseBasicParsing "https://raw.githubusercontent.com/momsolve7-rgb/momsolve-bootstrap/main/claude-woogyeong.md" -OutFile "$HOME\CLAUDE.md"
 
 # 5. meta_ad_scraper dependencies
 Write-Host "[3/6] installing Playwright and npm deps (about 3 min)..." -ForegroundColor Yellow
